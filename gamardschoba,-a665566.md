@@ -1,1 +1,1 @@
-temp
+[აბგდ idempotentschema](https://github.com/ombudsmanship-is/ombudsmanship-is/wiki/gamardschoba,-idempotentschema)
