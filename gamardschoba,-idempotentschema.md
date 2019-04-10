@@ -2,4 +2,4 @@
 
 [აბგ Azure DevOps](https://dev.azure.com/ombudsmanship-is/ombudsmanship-is/_wiki/wikis/ombudsmanship-is.wiki?pagePath=%2Fgamardschoba%2C%20idempotentschema)
 
-[აბგდე Kal-El](https://github.com/ombudsmanship-is/kal-el/wiki/gamardschoba,-idempotentschema)
+[აბგდე kal-el](https://github.com/ombudsmanship-is/kal-el/wiki/gamardschoba,-idempotentschema)
